@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="254" viewBox="0 0 760 254" role="img" aria-labelledby="chart">
+<title id="chart">TinyGPT · 100 道加法题，规则奖励 PPO 第 50 轮准确率，旧位置与最后有效动作配对比较</title>
+<rect width="760" height="254" fill="#f3f6f9"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#1e3344">
+<text x="22" y="34" font-size="21" font-weight="600">TinyGPT　/　100 道加法题</text>
+<text x="738" y="33" font-size="17" text-anchor="end">规则奖励 · PPO 第 50 轮准确率</text>
+<text x="24" y="72" font-size="18">种子</text>
+<text x="146" y="72" font-size="18" fill="#8a481c">旧位置</text>
+<text x="697" y="72" text-anchor="end" font-size="18" fill="#006353">最后有效动作</text>
+<path d="M125 84v130" stroke="#cfdae2" stroke-dasharray="3 4"/><text x="125" y="239" font-size="17" text-anchor="middle" fill="#44576c">0%</text>
+<path d="M261.25 84v130" stroke="#cfdae2" stroke-dasharray="3 4"/><text x="261.25" y="239" font-size="17" text-anchor="middle" fill="#44576c">25%</text>
+<path d="M397.5 84v130" stroke="#cfdae2" stroke-dasharray="3 4"/><text x="397.5" y="239" font-size="17" text-anchor="middle" fill="#44576c">50%</text>
+<path d="M533.75 84v130" stroke="#cfdae2" stroke-dasharray="3 4"/><text x="533.75" y="239" font-size="17" text-anchor="middle" fill="#44576c">75%</text>
+<path d="M670 84v130" stroke="#cfdae2" stroke-dasharray="3 4"/><text x="670" y="239" font-size="17" text-anchor="middle" fill="#44576c">100%</text>
+<g transform="translate(0 102)" font-family="Consolas, monospace" font-size="22"><text x="30" y="7">42</text><path d="M304.85 0H615.5" stroke="#8c9fae" stroke-width="2.5"/><circle cx="304.85" r="6" fill="#a9541d"/><text x="290.85" y="7" text-anchor="end" fill="#87421a">33%</text><circle cx="615.5" r="6" fill="#007462"/><text x="629.5" y="7" fill="#005e51">90%</text></g>
+<g transform="translate(0 149)" font-family="Consolas, monospace" font-size="22"><text x="30" y="7">43</text><path d="M337.55 0H620.95" stroke="#8c9fae" stroke-width="2.5"/><circle cx="337.55" r="6" fill="#a9541d"/><text x="323.55" y="7" text-anchor="end" fill="#87421a">39%</text><circle cx="620.95" r="6" fill="#007462"/><text x="634.95" y="7" fill="#005e51">91%</text></g>
+<g transform="translate(0 196)" font-family="Consolas, monospace" font-size="22"><text x="30" y="7">44</text><path d="M223.10000000000002 0H539.2" stroke="#8c9fae" stroke-width="2.5"/><circle cx="223.10000000000002" r="6" fill="#a9541d"/><text x="209.10000000000002" y="7" text-anchor="end" fill="#87421a">18%</text><circle cx="539.2" r="6" fill="#007462"/><text x="553.2" y="7" fill="#005e51">76%</text></g>
+</g></svg>
